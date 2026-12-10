@@ -1,0 +1,22 @@
+name: medicare_design
+description: MediCare laboratory 3 with Cubit and asynchronous JSON loading.
+publish_to: none
+version: 3.0.0+3
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/

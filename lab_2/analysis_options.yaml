@@ -1,0 +1,10 @@
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+
+linter:
+  rules:
+    avoid_print: true
+    prefer_const_constructors: true
+    use_super_parameters: true
